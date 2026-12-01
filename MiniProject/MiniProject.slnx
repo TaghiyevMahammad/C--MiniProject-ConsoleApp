@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="MiniProject_CS/MiniProject_CS.csproj" />
+  <Project Path="Domain/Domain.csproj" Id="55312f7e-62d8-47ef-b17e-ad88bc8f437a" />
+  <Project Path="MiniProject_CS/MiniProject.csproj" />
+  <Project Path="Repository/Repository.csproj" Id="e814865c-a656-4f73-9d40-6a3aa2143a6e" />
+  <Project Path="Service/Service.csproj" Id="51ff1181-0cdc-4d66-bfba-8c7d943ea834" />
 </Solution>

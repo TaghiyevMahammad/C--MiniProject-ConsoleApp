@@ -14,9 +14,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\MiniProject_CS\\MiniProject_CS.csproj",
-      "projectName": "MiniProject_CS",
-      "projectPath": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\MiniProject_CS\\MiniProject_CS.csproj",
+      "projectUniqueName": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\MiniProject_CS\\MiniProject.csproj",
+      "projectName": "MiniProject",
+      "projectPath": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\MiniProject_CS\\MiniProject.csproj",
       "packagesPath": "C:\\Users\\tagiy\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\MiniProject_CS\\obj\\",
       "projectStyle": "PackageReference",

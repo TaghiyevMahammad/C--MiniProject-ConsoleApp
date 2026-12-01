@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Helpers\Enum\" />
+    <Folder Include="Helpers\Extensions\" />
+    <Folder Include="Helpers\Exceptions\" />
+    <Folder Include="Helpers\Constants\" />
+    <Folder Include="Services\IServices\" />
+  </ItemGroup>
+
+</Project>
