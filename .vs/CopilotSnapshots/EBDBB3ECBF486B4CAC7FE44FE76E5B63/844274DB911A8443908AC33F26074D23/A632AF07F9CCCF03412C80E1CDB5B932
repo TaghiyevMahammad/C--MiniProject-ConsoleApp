@@ -1,0 +1,15 @@
+﻿using Repository.Repositories.IRepositories;
+using Repository.Data;
+using Domain.Models;
+
+namespace Repository.Repositories
+{
+    public class CategoryRepository : ICategoryRepository
+    {
+        public void Add (Category category)
+        {
+            category.Id = AppDbContext.GenerateCategoryId();
+
+        }
+    }
+}

@@ -4,10 +4,9 @@ namespace Repository.Repositories.IRepositories
 {
     public interface ICategoryRepository
     {
-        void Add(Category category);
+        void Create(Category category);
+        void Delete(Category category);
         Category GetById(int id);
         List<Category> GetAll();
-        void Delete(Category category);
-
     }
 }

@@ -1,0 +1,6 @@
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\MiniProject_CS\obj\Debug\net10.0\MiniProject.csproj.AssemblyReference.cache
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\MiniProject_CS\obj\Debug\net10.0\MiniProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\MiniProject_CS\obj\Debug\net10.0\MiniProject.AssemblyInfoInputs.cache
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\MiniProject_CS\obj\Debug\net10.0\MiniProject.AssemblyInfo.cs
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\MiniProject_CS\obj\Debug\net10.0\MiniProject.csproj.CoreCompileInputs.cache
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\MiniProject_CS\obj\Debug\net10.0\MiniProject.sourcelink.json

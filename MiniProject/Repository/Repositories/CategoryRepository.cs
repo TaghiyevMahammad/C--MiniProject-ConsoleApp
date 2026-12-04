@@ -1,20 +1,34 @@
-﻿using Repository.Repositories.IRepositories;
+﻿using Domain.Models;
 using Repository.Data;
-using Domain.Models;
+using Repository.Repositories.IRepositories;
 
 namespace Repository.Repositories
 {
     public class CategoryRepository : ICategoryRepository
     {
-        private readonly AppDbContext _context;
-        public CategoryRepository(AppDbContext context)
+        private static int _id = 0;
+
+        public void Create(Category category)
         {
-            _context = context;
+            _id++;
+            category.Id = _id;
+            category.CreatedDate = DateTime.Now;
+            AppDbContext.Categories.Add(category);
         }
-        public void Add (Category category)
+
+        public void Delete(Category category)
         {
-            category.Id = _context.CategoryIdCounter++;
-           
+            AppDbContext.Categories.Remove(category);
+        }
+
+        public Category GetById(int id)
+        {
+            return AppDbContext.Categories.FirstOrDefault(c => c.Id == id);
+        }
+
+        public List<Category> GetAll()
+        {
+            return AppDbContext.Categories;
         }
     }
 }
