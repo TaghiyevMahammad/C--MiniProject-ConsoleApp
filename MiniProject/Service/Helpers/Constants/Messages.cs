@@ -2,12 +2,46 @@
 {
     public static class Messages
     {
+        public const string Menu =
+@"
+========== SHOP APPLICATION ==========
+ 1 - Kateqoriya yarat
+ 2 - Kateqoriyanı yenilə
+ 3 - Kateqoriyanı Id ilə sil
+ 4 - Kateqoriyanı Id ilə göstər
+ 5 - Kateqoriyaları ada görə sırala
+ 6 - Kateqoriyaları ada görə axtar
+ 7 - Bütün kateqoriyaları göstər
+ 8 - Məhsul yarat
+ 9 - Məhsulu yenilə
+10 - Məhsulu Id ilə sil
+11 - Məhsulu Id ilə göstər
+12 - Məhsulları ada görə axtar
+13 - Məhsulları kateqoriya adına görə filtrlə
+14 - Məhsulları qiymətə görə sırala
+15 - Bütün məhsulları göstər
+ 0 - Çıxış
+======================================";
+
+        public const string ChooseOption = "Seçiminizi daxil edin: ";
+        public const string WrongChoice = "Belə seçim yoxdur. 0-15 arası rəqəm daxil edin.";
+        public const string Goodbye = "Proqram bağlandı. Sağ olun!";
+
+        public const string EnterCategoryName = "Kateqoriya adını daxil edin: ";
+        public const string EnterCategoryId = "Kateqoriya Id-sini daxil edin: ";
+        public const string EnterProductName = "Məhsul adını daxil edin: ";
+        public const string EnterProductId = "Məhsul Id-sini daxil edin: ";
+        public const string EnterProductCount = "Məhsul sayını daxil edin: ";
+        public const string EnterProductPrice = "Məhsul qiymətini daxil edin: ";
+        public const string EnterSearchText = "Axtarış mətnini daxil edin: ";
+
         public const string CategoryCreated = "Kateqoriya uğurla yaradıldı.";
         public const string CategoryUpdated = "Kateqoriya uğurla yeniləndi.";
         public const string CategoryDeleted = "Kateqoriya uğurla silindi.";
         public const string CategoryNotFound = "Bu Id ilə kateqoriya tapılmadı.";
-        public const string CategoryHasProducts = "Bu kateqoriyada məhsul var, ona görə silinə bilməz.";
+        public const string CategoryHasProducts = "Bu kateqoriyada məhsul var, ona görə silinə bilməz. Əvvəlcə məhsulları silin.";
         public const string CategoryListEmpty = "Kateqoriya siyahısı boşdur.";
+        public const string CategoryCreateFirst = "Məhsul yaratmaq üçün əvvəlcə kateqoriya yaradın.";
 
         public const string ProductCreated = "Məhsul uğurla yaradıldı.";
         public const string ProductUpdated = "Məhsul uğurla yeniləndi.";
@@ -16,10 +50,14 @@
         public const string ProductListEmpty = "Məhsul siyahısı boşdur.";
 
         public const string EmptyName = "Ad boş ola bilməz.";
+        public const string EmptySearchText = "Axtarış mətni boş ola bilməz.";
         public const string NegativeCount = "Məhsul sayı mənfi ola bilməz.";
         public const string NegativePrice = "Qiymət mənfi ola bilməz.";
-        public const string NothingFound = "Heç nə tapılmadı.";
-        public const string WrongFormat = "Yanlış format. Yenidən daxil edin.";
-        public const string WrongChoice = "Belə seçim yoxdur.";
+        public const string WrongIdFormat = "Id müsbət tam ədəd olmalıdır. Yenidən daxil edin: ";
+        public const string WrongCountFormat = "Say tam ədəd olmalıdır. Yenidən daxil edin: ";
+        public const string WrongPriceFormat = "Qiymət rəqəm olmalıdır (məs: 12,50). Yenidən daxil edin: ";
+
+        public const string NothingFound = "Axtarışa uyğun nəticə tapılmadı.";
+        public const string UnexpectedError = "Gözlənilməz xəta baş verdi: ";
     }
 }
