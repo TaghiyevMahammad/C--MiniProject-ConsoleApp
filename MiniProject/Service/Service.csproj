@@ -7,10 +7,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Helpers\Enum\" />
-    <Folder Include="Helpers\Extensions\" />
-    <Folder Include="Helpers\Exceptions\" />
-    <Folder Include="Helpers\Constants\" />
     <Folder Include="Services\IServices\" />
   </ItemGroup>
 

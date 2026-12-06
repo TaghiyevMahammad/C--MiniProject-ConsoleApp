@@ -4,3 +4,15 @@ C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\Service\ob
 C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\Service\obj\Debug\net10.0\Service.AssemblyInfo.cs
 C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\Service\obj\Debug\net10.0\Service.csproj.CoreCompileInputs.cache
 C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\Service\obj\Debug\net10.0\Service.sourcelink.json
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\Service\bin\Debug\net10.0\Service.deps.json
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\Service\bin\Debug\net10.0\Service.dll
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\Service\bin\Debug\net10.0\Service.pdb
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\Service\bin\Debug\net10.0\Domain.dll
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\Service\bin\Debug\net10.0\Repository.dll
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\Service\bin\Debug\net10.0\Domain.pdb
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\Service\bin\Debug\net10.0\Repository.pdb
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\Service\obj\Debug\net10.0\Service.csproj.Up2Date
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\Service\obj\Debug\net10.0\Service.dll
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\Service\obj\Debug\net10.0\refint\Service.dll
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\Service\obj\Debug\net10.0\Service.pdb
+C:\Users\tagiy\OneDrive\Desktop\C--MiniProject-ConsoleApp\MiniProject\Service\obj\Debug\net10.0\ref\Service.dll

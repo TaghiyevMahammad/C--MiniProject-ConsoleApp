@@ -21,7 +21,7 @@ namespace Repository.Repositories
             AppDbContext.Categories.Remove(category);
         }
 
-        public Category GetById(int id)
+        public Category? GetById(int id)
         {
             return AppDbContext.Categories.FirstOrDefault(c => c.Id == id);
         }

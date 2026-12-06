@@ -21,7 +21,7 @@ namespace Repository.Repositories
             AppDbContext.Products.Remove(product);
         }
 
-        public Product GetById(int id)
+        public Product? GetById(int id)
         {
             return AppDbContext.Products.FirstOrDefault(p => p.Id == id);
         }

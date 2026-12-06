@@ -6,7 +6,7 @@ namespace Repository.Repositories.IRepositories
     {
         void Create(Category category);
         void Delete(Category category);
-        Category GetById(int id);
+        Category? GetById(int id);
         List<Category> GetAll();
     }
 }
