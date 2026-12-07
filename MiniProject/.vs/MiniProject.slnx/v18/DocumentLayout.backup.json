@@ -114,9 +114,9 @@
               "Title": "ProductService.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Services\\ProductService.cs",
               "RelativeDocumentMoniker": "Service\\Services\\ProductService.cs",
-              "ToolTip": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Services\\ProductService.cs*",
-              "RelativeToolTip": "Service\\Services\\ProductService.cs*",
-              "ViewState": "AgIAAGgAAAAAAAAAAAA2wHoAAAABAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Services\\ProductService.cs",
+              "RelativeToolTip": "Service\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T09:09:31.79Z",
               "EditorCaption": "",
@@ -128,12 +128,11 @@
               "Title": "IProductService.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Services\\IServices\\IProductService.cs",
               "RelativeDocumentMoniker": "Service\\Services\\IServices\\IProductService.cs",
-              "ToolTip": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Services\\IServices\\IProductService.cs*",
-              "RelativeToolTip": "Service\\Services\\IServices\\IProductService.cs*",
+              "ToolTip": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Services\\IServices\\IProductService.cs",
+              "RelativeToolTip": "Service\\Services\\IServices\\IProductService.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAQwA8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T09:08:16.261Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -147,7 +146,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T08:12:31.668Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
