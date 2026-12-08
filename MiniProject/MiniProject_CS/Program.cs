@@ -1,12 +1,13 @@
 ﻿using System.Text;
 using MiniProject.Controllers;
+using MiniProject.Helpers;
 using Service.Helpers.Constants;
 using Service.Helpers.Enums;
 using Service.Helpers.Exceptions;
 
 namespace MiniProject
 {
-    internal class Program
+    public class Program
     {
         static void Main(string[] args)
         {
@@ -18,14 +19,24 @@ namespace MiniProject
 
             while (true)
             {
-                Console.WriteLine(Messages.Menu);
+                Console.Clear();
+                ConsolePrinter.Menu(Messages.Menu);
                 Console.Write(Messages.ChooseOption);
 
                 if (!int.TryParse(Console.ReadLine(), out int choice))
                 {
-                    Console.WriteLine(Messages.WrongChoice);
+                    ConsolePrinter.Error(Messages.WrongChoice);
+                    ConsolePrinter.Pause(Messages.PressAnyKey);
                     continue;
                 }
+
+                if ((MenuOption)choice == MenuOption.Exit)
+                {
+                    ConsolePrinter.Success(Messages.Goodbye);
+                    return;
+                }
+
+                Console.WriteLine();
 
                 try
                 {
@@ -76,43 +87,41 @@ namespace MiniProject
                         case MenuOption.GetAllProducts:
                             productController.GetAll();
                             break;
-                        case MenuOption.Exit:
-                            Console.WriteLine(Messages.Goodbye);
-                            return;
                         default:
-                            Console.WriteLine(Messages.WrongChoice);
+                            ConsolePrinter.Error(Messages.WrongChoice);
                             break;
                     }
                 }
                 catch (NotFoundException ex)
                 {
-                    Console.WriteLine(ex.Message);
+                    ConsolePrinter.Error(ex.Message);
                 }
                 catch (EmptyNameException ex)
                 {
-                    Console.WriteLine(ex.Message);
+                    ConsolePrinter.Error(ex.Message);
                 }
                 catch (NegativeValueException ex)
                 {
-                    Console.WriteLine(ex.Message);
+                    ConsolePrinter.Error(ex.Message);
                 }
                 catch (CategoryHasProductsException ex)
                 {
-                    Console.WriteLine(ex.Message);
+                    ConsolePrinter.Error(ex.Message);
                 }
                 catch (AlreadyExistsException ex)
                 {
-                    Console.WriteLine(ex.Message);
+                    ConsolePrinter.Error(ex.Message);
                 }
                 catch (InvalidNameException ex)
                 {
-                    Console.WriteLine(ex.Message);
+                    ConsolePrinter.Error(ex.Message);
                 }
                 catch (Exception ex)
                 {
-                    Console.WriteLine(Messages.UnexpectedError + ex.Message);
+                    ConsolePrinter.Error(Messages.UnexpectedError + ex.Message);
                 }
 
+                ConsolePrinter.Pause(Messages.PressAnyKey);
             }
         }
     }

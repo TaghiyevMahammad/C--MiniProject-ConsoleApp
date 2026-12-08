@@ -23,7 +23,7 @@ namespace MiniProject.Controllers
         {
             if (_categoryService.GetAll().Count == 0)
             {
-                Console.WriteLine(Messages.CategoryCreateFirst);
+                ConsolePrinter.Warning(Messages.CategoryCreateFirst);
                 return;
             }
 
@@ -41,14 +41,14 @@ namespace MiniProject.Controllers
 
             _productService.Create(name, count, price, categoryId);
 
-            Console.WriteLine(Messages.ProductCreated);
+            ConsolePrinter.Success(Messages.ProductCreated);
         }
 
         public void Update()
         {
             if (_productService.GetAll().Count == 0)
             {
-                Console.WriteLine(Messages.ProductListEmpty);
+                ConsolePrinter.Warning(Messages.ProductListEmpty);
                 return;
             }
 
@@ -57,7 +57,7 @@ namespace MiniProject.Controllers
             int id = ConsoleInput.ReadId(Messages.EnterProductId);
             Product product = _productService.GetById(id);
 
-            Console.WriteLine(Messages.UpdateHint);
+            ConsolePrinter.Warning(Messages.UpdateHint);
 
             string? name;
 
@@ -72,7 +72,7 @@ namespace MiniProject.Controllers
 
                 if (name.Trim() == product.Name)
                 {
-                    Console.WriteLine(Messages.SameName);
+                    ConsolePrinter.Warning(Messages.SameName);
                     continue;
                 }
 
@@ -92,7 +92,7 @@ namespace MiniProject.Controllers
 
                 if (count != null && count == product.Count)
                 {
-                    Console.WriteLine(Messages.SameCount);
+                    ConsolePrinter.Warning(Messages.SameCount);
                     continue;
                 }
 
@@ -107,7 +107,7 @@ namespace MiniProject.Controllers
 
                 if (price != null && price == product.Price)
                 {
-                    Console.WriteLine(Messages.SamePrice);
+                    ConsolePrinter.Warning(Messages.SamePrice);
                     continue;
                 }
 
@@ -118,7 +118,7 @@ namespace MiniProject.Controllers
 
             if (name == null && count == null && price == null && categoryId == null)
             {
-                Console.WriteLine(Messages.NothingChanged);
+                ConsolePrinter.Warning(Messages.NothingChanged);
                 return;
             }
 
@@ -129,24 +129,34 @@ namespace MiniProject.Controllers
                 price ?? product.Price,
                 categoryId ?? product.Category.Id);
 
-            Console.WriteLine(Messages.ProductUpdated);
+            ConsolePrinter.Success(Messages.ProductUpdated);
         }
 
         public void Delete()
         {
             if (_productService.GetAll().Count == 0)
             {
-                Console.WriteLine(Messages.ProductListEmpty);
+                ConsolePrinter.Warning(Messages.ProductListEmpty);
                 return;
             }
 
             GetAll();
 
             int id = ConsoleInput.ReadId(Messages.EnterProductId);
+            Product product = _productService.GetById(id);
+
+            ConsolePrinter.Info(Messages.SelectedItem);
+            ConsolePrinter.Info(product.ToInfo());
+
+            if (!ConsoleInput.ReadYesNo(Messages.DeleteProductQuestion))
+            {
+                ConsolePrinter.Warning(Messages.OperationCancelled);
+                return;
+            }
 
             _productService.Delete(id);
 
-            Console.WriteLine(Messages.ProductDeleted);
+            ConsolePrinter.Success(Messages.ProductDeleted);
         }
 
         public void GetById()
@@ -155,7 +165,7 @@ namespace MiniProject.Controllers
 
             Product product = _productService.GetById(id);
 
-            Console.WriteLine(product.ToInfo());
+            ConsolePrinter.Info(product.ToInfo());
         }
 
         public void SearchByName()
@@ -192,13 +202,13 @@ namespace MiniProject.Controllers
         {
             if (!name.HasLetter())
             {
-                Console.WriteLine(Messages.NameMustHaveLetter);
+                ConsolePrinter.Error(Messages.NameMustHaveLetter);
                 return false;
             }
 
             if (_productService.ExistsByName(name, excludeId))
             {
-                Console.WriteLine(Messages.ProductAlreadyExists);
+                ConsolePrinter.Error(Messages.ProductAlreadyExists);
                 return false;
             }
 
@@ -237,7 +247,7 @@ namespace MiniProject.Controllers
 
                 if (categoryId == currentCategoryId)
                 {
-                    Console.WriteLine(Messages.SameCategory);
+                    ConsolePrinter.Warning(Messages.SameCategory);
                     continue;
                 }
 
@@ -261,7 +271,7 @@ namespace MiniProject.Controllers
             }
             catch (NotFoundException ex)
             {
-                Console.WriteLine(ex.Message);
+                ConsolePrinter.Error(ex.Message);
                 return false;
             }
         }
@@ -270,7 +280,7 @@ namespace MiniProject.Controllers
         {
             foreach (Category category in _categoryService.GetAll())
             {
-                Console.WriteLine(category.ToInfo());
+                ConsolePrinter.Info(category.ToInfo());
             }
         }
 
@@ -278,13 +288,13 @@ namespace MiniProject.Controllers
         {
             if (products.Count == 0)
             {
-                Console.WriteLine(emptyMessage);
+                ConsolePrinter.Warning(emptyMessage);
                 return;
             }
 
             foreach (Product product in products)
             {
-                Console.WriteLine(product.ToInfo());
+                ConsolePrinter.Info(product.ToInfo());
             }
         }
     }

@@ -63,6 +63,15 @@
         public const string SamePrice = "Yeni qiymət əvvəlki ilə eynidir. Başqa qiymət yazın və ya boş buraxın.";
         public const string SameCategory = "Məhsul artıq bu kateqoriyadadır. Başqa Id yazın və ya boş buraxın.";
         public const string NothingChanged = "Heç bir dəyişiklik edilmədi.";
+        public const string DeleteCategoryQuestion = "Kateqoriyanı silməkdən əminsiniz? (b - bəli / x - xeyr): ";
+        public const string DeleteProductQuestion = "Məhsulu silməkdən əminsiniz? (b - bəli / x - xeyr): ";
+        public const string DeleteWithProductsQuestion = "Kateqoriyanı bütün məhsulları ilə birlikdə silmək istəyirsiniz? (b - bəli / x - xeyr): ";
+        public const string CategoryHasProductsWarning = "Diqqət! Bu kateqoriyaya aid məhsul sayı: ";
+        public const string CategoryDeletedWithProducts = "Kateqoriya və onun bütün məhsulları uğurla silindi.";
+        public const string OperationCancelled = "Əməliyyat ləğv edildi.";
+        public const string WrongYesNo = "Yalnız b (bəli) və ya x (xeyr) daxil edin.";
+        public const string PressAnyKey = "Davam etmək üçün istənilən düyməyə basın...";
+        public const string SelectedItem = "Seçilmiş:";
         public const string WrongIdFormat = "Id müsbət tam ədəd olmalıdır.";
         public const string WrongCountFormat = "Say tam ədəd olmalıdır.";
         public const string WrongPriceFormat = "Qiymət rəqəm olmalıdır (məs: 12,50).";

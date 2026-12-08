@@ -15,7 +15,7 @@ namespace MiniProject.Helpers
 
                 if (input.IsEmpty())
                 {
-                    Console.WriteLine(errorMessage);
+                    ConsolePrinter.Error(errorMessage);
                     continue;
                 }
 
@@ -135,11 +135,32 @@ namespace MiniProject.Helpers
             }
         }
 
+        public static bool ReadYesNo(string message)
+        {
+            while (true)
+            {
+                Console.Write(message);
+                string input = (Console.ReadLine() ?? "").Trim().ToLower();
+
+                if (input == "b" || input == "bəli" || input == "beli")
+                {
+                    return true;
+                }
+
+                if (input == "x" || input == "xeyr")
+                {
+                    return false;
+                }
+
+                ConsolePrinter.Error(Messages.WrongYesNo);
+            }
+        }
+
         private static bool IsValidId(string input, out int id)
         {
             if (!int.TryParse(input.Trim(), out id) || id <= 0)
             {
-                Console.WriteLine(Messages.WrongIdFormat);
+                ConsolePrinter.Error(Messages.WrongIdFormat);
                 return false;
             }
 
@@ -152,13 +173,13 @@ namespace MiniProject.Helpers
 
             if (!int.TryParse(input, out count))
             {
-                Console.WriteLine(Messages.WrongCountFormat);
+                ConsolePrinter.Error(Messages.WrongCountFormat);
                 return false;
             }
 
             if (count < 0 || input.StartsWith("-"))
             {
-                Console.WriteLine(Messages.NegativeCount);
+                ConsolePrinter.Error(Messages.NegativeCount);
                 return false;
             }
 
@@ -171,19 +192,19 @@ namespace MiniProject.Helpers
 
             if (!decimal.TryParse(input, NumberStyles.Number, CultureInfo.InvariantCulture, out price))
             {
-                Console.WriteLine(Messages.WrongPriceFormat);
+                ConsolePrinter.Error(Messages.WrongPriceFormat);
                 return false;
             }
 
             if (price < 0 || input.StartsWith("-"))
             {
-                Console.WriteLine(Messages.NegativePrice);
+                ConsolePrinter.Error(Messages.NegativePrice);
                 return false;
             }
 
             if (price == 0)
             {
-                Console.WriteLine(Messages.PriceMustBePositive);
+                ConsolePrinter.Error(Messages.PriceMustBePositive);
                 return false;
             }
 

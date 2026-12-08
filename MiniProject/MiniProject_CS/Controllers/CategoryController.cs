@@ -28,14 +28,14 @@ namespace MiniProject.Controllers
 
             _categoryService.Create(name);
 
-            Console.WriteLine(Messages.CategoryCreated);
+            ConsolePrinter.Success(Messages.CategoryCreated);
         }
 
         public void Update()
         {
             if (_categoryService.GetAll().Count == 0)
             {
-                Console.WriteLine(Messages.CategoryListEmpty);
+                ConsolePrinter.Warning(Messages.CategoryListEmpty);
                 return;
             }
 
@@ -44,7 +44,7 @@ namespace MiniProject.Controllers
             int id = ConsoleInput.ReadId(Messages.EnterCategoryId);
             Category category = _categoryService.GetById(id);
 
-            Console.WriteLine(Messages.UpdateHint);
+            ConsolePrinter.Warning(Messages.UpdateHint);
 
             string? name;
 
@@ -59,7 +59,7 @@ namespace MiniProject.Controllers
 
                 if (name.Trim() == category.Name)
                 {
-                    Console.WriteLine(Messages.SameName);
+                    ConsolePrinter.Warning(Messages.SameName);
                     continue;
                 }
 
@@ -73,30 +73,58 @@ namespace MiniProject.Controllers
 
             if (name == null)
             {
-                Console.WriteLine(Messages.NothingChanged);
+                ConsolePrinter.Warning(Messages.NothingChanged);
                 return;
             }
 
             _categoryService.Update(id, name);
 
-            Console.WriteLine(Messages.CategoryUpdated);
+            ConsolePrinter.Success(Messages.CategoryUpdated);
         }
 
         public void Delete()
         {
             if (_categoryService.GetAll().Count == 0)
             {
-                Console.WriteLine(Messages.CategoryListEmpty);
+                ConsolePrinter.Warning(Messages.CategoryListEmpty);
                 return;
             }
 
             GetAll();
 
             int id = ConsoleInput.ReadId(Messages.EnterCategoryId);
+            Category category = _categoryService.GetById(id);
+
+            ConsolePrinter.Info(Messages.SelectedItem);
+            ConsolePrinter.Info(category.ToInfo());
+
+            int productCount = _categoryService.GetProductCount(id);
+
+            if (productCount > 0)
+            {
+                ConsolePrinter.Warning(Messages.CategoryHasProductsWarning + productCount);
+
+                if (!ConsoleInput.ReadYesNo(Messages.DeleteWithProductsQuestion))
+                {
+                    ConsolePrinter.Warning(Messages.OperationCancelled);
+                    return;
+                }
+
+                _categoryService.Delete(id, true);
+
+                ConsolePrinter.Success(Messages.CategoryDeletedWithProducts);
+                return;
+            }
+
+            if (!ConsoleInput.ReadYesNo(Messages.DeleteCategoryQuestion))
+            {
+                ConsolePrinter.Warning(Messages.OperationCancelled);
+                return;
+            }
 
             _categoryService.Delete(id);
 
-            Console.WriteLine(Messages.CategoryDeleted);
+            ConsolePrinter.Success(Messages.CategoryDeleted);
         }
 
         public void GetById()
@@ -105,7 +133,7 @@ namespace MiniProject.Controllers
 
             Category category = _categoryService.GetById(id);
 
-            Console.WriteLine(category.ToInfo());
+            ConsolePrinter.Info(category.ToInfo());
         }
 
         public void SortByName()
@@ -135,13 +163,13 @@ namespace MiniProject.Controllers
         {
             if (!name.HasLetter())
             {
-                Console.WriteLine(Messages.NameMustHaveLetter);
+                ConsolePrinter.Error(Messages.NameMustHaveLetter);
                 return false;
             }
 
             if (_categoryService.ExistsByName(name, excludeId))
             {
-                Console.WriteLine(Messages.CategoryAlreadyExists);
+                ConsolePrinter.Error(Messages.CategoryAlreadyExists);
                 return false;
             }
 
@@ -152,13 +180,13 @@ namespace MiniProject.Controllers
         {
             if (categories.Count == 0)
             {
-                Console.WriteLine(emptyMessage);
+                ConsolePrinter.Warning(emptyMessage);
                 return;
             }
 
             foreach (Category category in categories)
             {
-                Console.WriteLine(category.ToInfo());
+                ConsolePrinter.Info(category.ToInfo());
             }
         }
     }

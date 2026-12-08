@@ -64,18 +64,30 @@ namespace Service.Services
             category.Name = name.Trim();
         }
 
-        public void Delete(int id)
+        public void Delete(int id, bool deleteProducts = false)
         {
             Category category = GetById(id);
 
-            bool hasProducts = _productRepository.GetAll().Any(p => p.Category.Id == id);
+            List<Product> products = _productRepository.GetAll().Where(p => p.Category.Id == id).ToList();
 
-            if (hasProducts)
+            if (products.Count > 0 && !deleteProducts)
             {
                 throw new CategoryHasProductsException(Messages.CategoryHasProducts);
             }
 
+            foreach (Product product in products)
+            {
+                _productRepository.Delete(product);
+            }
+
             _categoryRepository.Delete(category);
+        }
+
+        public int GetProductCount(int id)
+        {
+            GetById(id);
+
+            return _productRepository.GetAll().Count(p => p.Category.Id == id);
         }
 
         public Category GetById(int id)
