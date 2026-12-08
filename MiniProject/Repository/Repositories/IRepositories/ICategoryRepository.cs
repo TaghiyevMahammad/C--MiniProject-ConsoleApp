@@ -2,11 +2,7 @@
 
 namespace Repository.Repositories.IRepositories
 {
-    public interface ICategoryRepository
+    public interface ICategoryRepository : IBaseRepository<Category>
     {
-        void Create(Category category);
-        void Delete(Category category);
-        Category? GetById(int id);
-        List<Category> GetAll();
     }
 }

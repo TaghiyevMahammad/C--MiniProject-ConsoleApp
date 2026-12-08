@@ -4,31 +4,10 @@ using Repository.Repositories.IRepositories;
 
 namespace Repository.Repositories
 {
-    public class ProductRepository : IProductRepository
+    public class ProductRepository : BaseRepository<Product>, IProductRepository
     {
-        private static int _id = 0;
-
-        public void Create(Product product)
+        public ProductRepository() : base(AppDbContext.Products)
         {
-            _id++;
-            product.Id = _id;
-            product.CreatedDate = DateTime.Now;
-            AppDbContext.Products.Add(product);
-        }
-
-        public void Delete(Product product)
-        {
-            AppDbContext.Products.Remove(product);
-        }
-
-        public Product? GetById(int id)
-        {
-            return AppDbContext.Products.FirstOrDefault(p => p.Id == id);
-        }
-
-        public List<Product> GetAll()
-        {
-            return AppDbContext.Products;
         }
     }
 }

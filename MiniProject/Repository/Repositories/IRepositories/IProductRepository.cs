@@ -2,11 +2,7 @@
 
 namespace Repository.Repositories.IRepositories
 {
-    public interface IProductRepository
+    public interface IProductRepository : IBaseRepository<Product>
     {
-        void Create(Product product);
-        void Delete(Product product);
-        Product? GetById(int id);
-        List<Product> GetAll();
     }
 }
