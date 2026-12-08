@@ -19,11 +19,13 @@ namespace MiniProject
 
             while (true)
             {
-                Console.Clear();
-                ConsolePrinter.Menu(Messages.Menu);
+                Console.WriteLine();
+    ConsolePrinter.Menu(Messages.Menu);
                 Console.Write(Messages.ChooseOption);
 
-                if (!int.TryParse(Console.ReadLine(), out int choice))
+                string input = (Console.ReadLine() ?? "").Trim();
+
+                if (input.StartsWith("+") || !int.TryParse(input, out int choice))
                 {
                     ConsolePrinter.Error(Messages.WrongChoice);
                     ConsolePrinter.Pause(Messages.PressAnyKey);

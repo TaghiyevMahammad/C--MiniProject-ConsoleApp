@@ -158,7 +158,16 @@ namespace MiniProject.Helpers
 
         private static bool IsValidId(string input, out int id)
         {
-            if (!int.TryParse(input.Trim(), out id) || id <= 0)
+            input = input.Trim();
+
+            if (input.StartsWith("+"))
+            {
+                id = 0;
+                ConsolePrinter.Error(Messages.WrongIdFormat);
+                return false;
+            }
+
+            if (!int.TryParse(input, out id) || id <= 0)
             {
                 ConsolePrinter.Error(Messages.WrongIdFormat);
                 return false;
@@ -170,6 +179,13 @@ namespace MiniProject.Helpers
         private static bool IsValidCount(string input, out int count)
         {
             input = input.Trim();
+
+            if (input.StartsWith("+"))
+            {
+                count = 0;
+                ConsolePrinter.Error(Messages.WrongCountFormat);
+                return false;
+            }
 
             if (!int.TryParse(input, out count))
             {
@@ -189,6 +205,13 @@ namespace MiniProject.Helpers
         private static bool IsValidPrice(string input, out decimal price)
         {
             input = input.Trim().Replace(',', '.');
+
+            if (input.StartsWith("+"))
+            {
+                price = 0;
+                ConsolePrinter.Error(Messages.WrongPriceFormat);
+                return false;
+            }
 
             if (!decimal.TryParse(input, NumberStyles.Number, CultureInfo.InvariantCulture, out price))
             {
