@@ -61,15 +61,66 @@ namespace MiniProject.Controllers
 
             string? name;
 
-            do
+            while (true)
             {
                 name = ConsoleInput.ReadOptionalText(Messages.EnterProductName);
-            }
-            while (name != null && !IsValidName(name, id));
 
-            int? count = ConsoleInput.ReadOptionalCount(Messages.EnterProductCount);
-            decimal? price = ConsoleInput.ReadOptionalPrice(Messages.EnterProductPrice);
-            int? categoryId = ReadOptionalCategoryId();
+                if (name == null)
+                {
+                    break;
+                }
+
+                if (name.Trim() == product.Name)
+                {
+                    Console.WriteLine(Messages.SameName);
+                    continue;
+                }
+
+                if (!IsValidName(name, id))
+                {
+                    continue;
+                }
+
+                break;
+            }
+
+            int? count;
+
+            while (true)
+            {
+                count = ConsoleInput.ReadOptionalCount(Messages.EnterProductCount);
+
+                if (count != null && count == product.Count)
+                {
+                    Console.WriteLine(Messages.SameCount);
+                    continue;
+                }
+
+                break;
+            }
+
+            decimal? price;
+
+            while (true)
+            {
+                price = ConsoleInput.ReadOptionalPrice(Messages.EnterProductPrice);
+
+                if (price != null && price == product.Price)
+                {
+                    Console.WriteLine(Messages.SamePrice);
+                    continue;
+                }
+
+                break;
+            }
+
+            int? categoryId = ReadOptionalCategoryId(product.Category.Id);
+
+            if (name == null && count == null && price == null && categoryId == null)
+            {
+                Console.WriteLine(Messages.NothingChanged);
+                return;
+            }
 
             _productService.Update(
                 id,
@@ -169,17 +220,34 @@ namespace MiniProject.Controllers
             return categoryId;
         }
 
-        private int? ReadOptionalCategoryId()
+        private int? ReadOptionalCategoryId(int currentCategoryId)
         {
             ShowCategories();
 
             int? categoryId;
 
-            do
+            while (true)
             {
                 categoryId = ConsoleInput.ReadOptionalId(Messages.EnterCategoryId);
+
+                if (categoryId == null)
+                {
+                    break;
+                }
+
+                if (categoryId == currentCategoryId)
+                {
+                    Console.WriteLine(Messages.SameCategory);
+                    continue;
+                }
+
+                if (!CategoryExists(categoryId.Value))
+                {
+                    continue;
+                }
+
+                break;
             }
-            while (categoryId != null && !CategoryExists(categoryId.Value));
 
             return categoryId;
         }

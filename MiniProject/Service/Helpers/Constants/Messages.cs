@@ -58,6 +58,11 @@
         public const string NegativePrice = "Qiymət mənfi ola bilməz.";
         public const string PriceMustBePositive = "Qiymət 0-dan böyük olmalıdır.";
         public const string UpdateHint = "Dəyişmək istəmədiyiniz sahəni boş buraxın, köhnə dəyər qalacaq.";
+        public const string SameName = "Yeni ad əvvəlki ilə eynidir. Başqa ad yazın və ya boş buraxın.";
+        public const string SameCount = "Yeni say əvvəlki ilə eynidir. Başqa say yazın və ya boş buraxın.";
+        public const string SamePrice = "Yeni qiymət əvvəlki ilə eynidir. Başqa qiymət yazın və ya boş buraxın.";
+        public const string SameCategory = "Məhsul artıq bu kateqoriyadadır. Başqa Id yazın və ya boş buraxın.";
+        public const string NothingChanged = "Heç bir dəyişiklik edilmədi.";
         public const string WrongIdFormat = "Id müsbət tam ədəd olmalıdır.";
         public const string WrongCountFormat = "Say tam ədəd olmalıdır.";
         public const string WrongPriceFormat = "Qiymət rəqəm olmalıdır (məs: 12,50).";

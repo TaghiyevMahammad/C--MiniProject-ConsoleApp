@@ -48,13 +48,36 @@ namespace MiniProject.Controllers
 
             string? name;
 
-            do
+            while (true)
             {
                 name = ConsoleInput.ReadOptionalText(Messages.EnterCategoryName);
-            }
-            while (name != null && !IsValidName(name, id));
 
-            _categoryService.Update(id, name ?? category.Name);
+                if (name == null)
+                {
+                    break;
+                }
+
+                if (name.Trim() == category.Name)
+                {
+                    Console.WriteLine(Messages.SameName);
+                    continue;
+                }
+
+                if (!IsValidName(name, id))
+                {
+                    continue;
+                }
+
+                break;
+            }
+
+            if (name == null)
+            {
+                Console.WriteLine(Messages.NothingChanged);
+                return;
+            }
+
+            _categoryService.Update(id, name);
 
             Console.WriteLine(Messages.CategoryUpdated);
         }
