@@ -109,7 +109,13 @@ namespace MiniProject.Controllers
 
         public void SearchByName()
         {
-            string text = ConsoleInput.ReadText(Messages.EnterSearchText, Messages.EmptySearchText);
+            string text = ConsoleInput.ReadOptionalText(Messages.EnterSearchText) ?? "";
+
+            if (text.IsEmpty())
+            {
+                ShowList(_productService.SearchByName(text), Messages.ProductListEmpty);
+                return;
+            }
 
             ShowList(_productService.SearchByName(text), Messages.NothingFound);
         }

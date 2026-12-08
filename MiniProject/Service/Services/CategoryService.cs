@@ -99,7 +99,7 @@ namespace Service.Services
         {
             if (text.IsEmpty())
             {
-                throw new EmptyNameException(Messages.EmptySearchText);
+                return GetAll();
             }
 
             return _categoryRepository.GetAll().Where(c => c.Name.ContainsIgnoreCase(text)).ToList();

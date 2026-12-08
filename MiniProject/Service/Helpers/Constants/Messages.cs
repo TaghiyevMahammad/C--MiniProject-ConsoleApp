@@ -33,7 +33,7 @@
         public const string EnterProductId = "Məhsul Id-sini daxil edin: ";
         public const string EnterProductCount = "Məhsul sayını daxil edin: ";
         public const string EnterProductPrice = "Məhsul qiymətini daxil edin: ";
-        public const string EnterSearchText = "Axtarış mətnini daxil edin: ";
+        public const string EnterSearchText = "Axtarış mətnini daxil edin (boş buraxsanız, hamısı göstəriləcək): ";
 
         public const string CategoryCreated = "Kateqoriya uğurla yaradıldı.";
         public const string CategoryUpdated = "Kateqoriya uğurla yeniləndi.";

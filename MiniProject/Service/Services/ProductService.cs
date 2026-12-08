@@ -86,7 +86,7 @@ namespace Service.Services
         {
             if (text.IsEmpty())
             {
-                throw new EmptyNameException(Messages.EmptySearchText);
+                return GetAll();
             }
 
             return _productRepository.GetAll().Where(p => p.Name.ContainsIgnoreCase(text)).ToList();
