@@ -26,6 +26,11 @@ namespace Service.Services
                 throw new EmptyNameException(Messages.EmptyName);
             }
 
+            if (!name.HasLetter())
+            {
+                throw new InvalidNameException(Messages.NameMustHaveLetter);
+            }
+
             if (ExistsByName(name))
             {
                 throw new AlreadyExistsException(Messages.CategoryAlreadyExists);
@@ -44,6 +49,11 @@ namespace Service.Services
             if (name.IsEmpty())
             {
                 throw new EmptyNameException(Messages.EmptyName);
+            }
+
+            if (!name.HasLetter())
+            {
+                throw new InvalidNameException(Messages.NameMustHaveLetter);
             }
 
             if (ExistsByName(name, id))

@@ -91,6 +91,12 @@ namespace MiniProject.Controllers
             {
                 string name = ConsoleInput.ReadText(Messages.EnterCategoryName, Messages.EmptyName);
 
+                if (!name.HasLetter())
+                {
+                    Console.WriteLine(Messages.NameMustHaveLetter);
+                    continue;
+                }
+
                 if (_categoryService.ExistsByName(name, excludeId))
                 {
                     Console.WriteLine(Messages.CategoryAlreadyExists);

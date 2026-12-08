@@ -23,6 +23,22 @@
       "RelativeMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|solutionrelative:service\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|c:\\users\\tagiy\\onedrive\\desktop\\c--miniproject-consoleapp\\miniproject\\service\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|solutionrelative:service\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|c:\\users\\tagiy\\onedrive\\desktop\\c--miniproject-consoleapp\\miniproject\\service\\helpers\\exceptions\\invalidnameexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|solutionrelative:service\\helpers\\exceptions\\invalidnameexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|c:\\users\\tagiy\\onedrive\\desktop\\c--miniproject-consoleapp\\miniproject\\service\\helpers\\extensions\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|solutionrelative:service\\helpers\\extensions\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|c:\\users\\tagiy\\onedrive\\desktop\\c--miniproject-consoleapp\\miniproject\\service\\helpers\\constants\\messages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|solutionrelative:service\\helpers\\constants\\messages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|c:\\users\\tagiy\\onedrive\\desktop\\c--miniproject-consoleapp\\miniproject\\service\\services\\iservices\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|solutionrelative:service\\services\\iservices\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -33,10 +49,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|c:\\users\\tagiy\\onedrive\\desktop\\c--miniproject-consoleapp\\miniproject\\service\\helpers\\exceptions\\alreadyexistsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|solutionrelative:service\\helpers\\exceptions\\alreadyexistsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|c:\\users\\tagiy\\onedrive\\desktop\\c--miniproject-consoleapp\\miniproject\\service\\helpers\\constants\\messages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|solutionrelative:service\\helpers\\constants\\messages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4EC4ABD9-D347-3232-C6AE-4E1B68496858}|MiniProject_CS\\MiniProject.csproj|c:\\users\\tagiy\\onedrive\\desktop\\c--miniproject-consoleapp\\miniproject\\miniproject_cs\\helpers\\consoleinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -79,10 +91,6 @@
       "RelativeMoniker": "D:0:0:{55312F7E-62D8-47EF-B17E-AD88BC8F437A}|Domain\\Domain.csproj|solutionrelative:domain\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|c:\\users\\tagiy\\onedrive\\desktop\\c--miniproject-consoleapp\\miniproject\\service\\helpers\\extensions\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|solutionrelative:service\\helpers\\extensions\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|c:\\users\\tagiy\\onedrive\\desktop\\c--miniproject-consoleapp\\miniproject\\service\\helpers\\exceptions\\categoryhasproductsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|solutionrelative:service\\helpers\\exceptions\\categoryhasproductsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -113,10 +121,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{4EC4ABD9-D347-3232-C6AE-4E1B68496858}|MiniProject_CS\\MiniProject.csproj|c:\\users\\tagiy\\onedrive\\desktop\\c--miniproject-consoleapp\\miniproject\\miniproject_cs\\miniproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{4EC4ABD9-D347-3232-C6AE-4E1B68496858}|MiniProject_CS\\MiniProject.csproj|solutionrelative:miniproject_cs\\miniproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|c:\\users\\tagiy\\onedrive\\desktop\\c--miniproject-consoleapp\\miniproject\\service\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{51FF1181-0CDC-4D66-BFBA-8C7D943EA834}|Service\\Service.csproj|solutionrelative:service\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -126,11 +130,25 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 6,
+              "Title": "InvalidNameException.cs",
+              "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Helpers\\Exceptions\\InvalidNameException.cs",
+              "RelativeDocumentMoniker": "Service\\Helpers\\Exceptions\\InvalidNameException.cs",
+              "ToolTip": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Helpers\\Exceptions\\InvalidNameException.cs",
+              "RelativeToolTip": "Service\\Helpers\\Exceptions\\InvalidNameException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T05:24:32.522Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "AlreadyExistsException.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Helpers\\Exceptions\\AlreadyExistsException.cs",
               "RelativeDocumentMoniker": "Service\\Helpers\\Exceptions\\AlreadyExistsException.cs",
@@ -139,7 +157,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T05:04:30.846Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -150,7 +167,7 @@
               "RelativeDocumentMoniker": "MiniProject_CS\\Controllers\\ProductController.cs",
               "ToolTip": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\MiniProject_CS\\Controllers\\ProductController.cs",
               "RelativeToolTip": "MiniProject_CS\\Controllers\\ProductController.cs",
-              "ViewState": "AgIAAHQAAAAAAAAAAAAuwJIAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAswJgAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T07:09:36.878Z",
               "EditorCaption": "",
@@ -164,7 +181,7 @@
               "RelativeDocumentMoniker": "MiniProject_CS\\Controllers\\CategoryController.cs",
               "ToolTip": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\MiniProject_CS\\Controllers\\CategoryController.cs",
               "RelativeToolTip": "MiniProject_CS\\Controllers\\CategoryController.cs",
-              "ViewState": "AgIAAEcAAAAAAAAAAAAuwGUAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAswGsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T07:09:01.543Z",
               "EditorCaption": "",
@@ -172,7 +189,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "ConsoleInput.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\MiniProject_CS\\Helpers\\ConsoleInput.cs",
               "RelativeDocumentMoniker": "MiniProject_CS\\Helpers\\ConsoleInput.cs",
@@ -181,12 +198,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T07:04:31.144Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "ModelExtensions.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Helpers\\Extensions\\ModelExtensions.cs",
               "RelativeDocumentMoniker": "Service\\Helpers\\Extensions\\ModelExtensions.cs",
@@ -205,7 +221,7 @@
               "RelativeDocumentMoniker": "Service\\Services\\ProductService.cs",
               "ToolTip": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Services\\ProductService.cs",
               "RelativeToolTip": "Service\\Services\\ProductService.cs",
-              "ViewState": "AgIAAGsAAAAAAAAAAAAAAIkAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAIwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T09:09:31.79Z",
               "EditorCaption": "",
@@ -213,7 +229,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "IProductService.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Services\\IServices\\IProductService.cs",
               "RelativeDocumentMoniker": "Service\\Services\\IServices\\IProductService.cs",
@@ -222,7 +238,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T09:08:16.261Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -233,7 +248,7 @@
               "RelativeDocumentMoniker": "Service\\Services\\CategoryService.cs",
               "ToolTip": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Services\\CategoryService.cs",
               "RelativeToolTip": "Service\\Services\\CategoryService.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAAAAAGsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAACEAAAAAAAAAAAAwwEAAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T08:12:31.668Z",
               "EditorCaption": "",
@@ -241,7 +256,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "ICategoryService.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Services\\IServices\\ICategoryService.cs",
               "RelativeDocumentMoniker": "Service\\Services\\IServices\\ICategoryService.cs",
@@ -250,7 +265,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T08:12:05.517Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -261,7 +275,7 @@
               "RelativeDocumentMoniker": "MiniProject_CS\\Program.cs",
               "ToolTip": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\MiniProject_CS\\Program.cs",
               "RelativeToolTip": "MiniProject_CS\\Program.cs",
-              "ViewState": "AgIAAE8AAAAAAAAAAAAQwFwAAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAQwG0AAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T08:02:54.019Z",
               "EditorCaption": "",
@@ -269,20 +283,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 7,
               "Title": "StringExtensions.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Helpers\\Extensions\\StringExtensions.cs",
               "RelativeDocumentMoniker": "Service\\Helpers\\Extensions\\StringExtensions.cs",
               "ToolTip": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Helpers\\Extensions\\StringExtensions.cs",
               "RelativeToolTip": "Service\\Helpers\\Extensions\\StringExtensions.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAswCoAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T07:59:06.718Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 22,
               "Title": "CategoryHasProductsException.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Helpers\\Exceptions\\CategoryHasProductsException.cs",
               "RelativeDocumentMoniker": "Service\\Helpers\\Exceptions\\CategoryHasProductsException.cs",
@@ -295,7 +310,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 23,
               "Title": "NegativeValueException.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Helpers\\Exceptions\\NegativeValueException.cs",
               "RelativeDocumentMoniker": "Service\\Helpers\\Exceptions\\NegativeValueException.cs",
@@ -308,7 +323,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 24,
               "Title": "EmptyNameException.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Helpers\\Exceptions\\EmptyNameException.cs",
               "RelativeDocumentMoniker": "Service\\Helpers\\Exceptions\\EmptyNameException.cs",
@@ -321,7 +336,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 25,
               "Title": "NotFoundException.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Helpers\\Exceptions\\NotFoundException.cs",
               "RelativeDocumentMoniker": "Service\\Helpers\\Exceptions\\NotFoundException.cs",
@@ -340,7 +355,7 @@
               "RelativeDocumentMoniker": "Service\\Helpers\\Constants\\Messages.cs",
               "ToolTip": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Helpers\\Constants\\Messages.cs",
               "RelativeToolTip": "Service\\Helpers\\Constants\\Messages.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAUwDMAAABVAAAAAAAAAA==",
+              "ViewState": "AgIAACsAAAAAAAAAAAAzwDYAAABWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T07:48:17.562Z",
               "EditorCaption": "",
@@ -348,7 +363,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 26,
               "Title": "MenuOption.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Helpers\\Enum\\MenuOption.cs",
               "RelativeDocumentMoniker": "Service\\Helpers\\Enum\\MenuOption.cs",
@@ -361,7 +376,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "ProductRepository.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Repository\\Repositories\\ProductRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\ProductRepository.cs",
@@ -374,7 +389,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 17,
               "Title": "CategoryRepository.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Repository\\Repositories\\CategoryRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\CategoryRepository.cs",
@@ -387,7 +402,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "IProductRepository.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Repository\\Repositories\\IRepositories\\IProductRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\IRepositories\\IProductRepository.cs",
@@ -400,7 +415,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 18,
               "Title": "ICategoryRepository.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Repository\\Repositories\\IRepositories\\ICategoryRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\IRepositories\\ICategoryRepository.cs",
@@ -413,7 +428,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Repository\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Repository\\Data\\AppDbContext.cs",
@@ -426,7 +441,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 21,
               "Title": "BaseEntity.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Domain\\Models\\BaseEntity.cs",
               "RelativeDocumentMoniker": "Domain\\Models\\BaseEntity.cs",
@@ -439,7 +454,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 20,
               "Title": "Category.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Domain\\Models\\Category.cs",
               "RelativeDocumentMoniker": "Domain\\Models\\Category.cs",
@@ -452,7 +467,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 19,
               "Title": "Product.cs",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Domain\\Models\\Product.cs",
               "RelativeDocumentMoniker": "Domain\\Models\\Product.cs",
@@ -465,7 +480,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 29,
               "Title": "MiniProject.csproj",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\MiniProject_CS\\MiniProject.csproj",
               "RelativeDocumentMoniker": "MiniProject_CS\\MiniProject.csproj",
@@ -478,7 +493,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 5,
               "Title": "Service.csproj",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Service\\Service.csproj",
               "RelativeDocumentMoniker": "Service\\Service.csproj",
@@ -487,11 +502,12 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-01T04:40:29.812Z",
+              "EditorCaption": "",
               "OwnerCaption": "Service.csproj"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 28,
               "Title": "Repository.csproj",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Repository\\Repository.csproj",
               "RelativeDocumentMoniker": "Repository\\Repository.csproj",
@@ -504,7 +520,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 27,
               "Title": "Domain.csproj",
               "DocumentMoniker": "C:\\Users\\tagiy\\OneDrive\\Desktop\\C--MiniProject-ConsoleApp\\MiniProject\\Domain\\Domain.csproj",
               "RelativeDocumentMoniker": "Domain\\Domain.csproj",

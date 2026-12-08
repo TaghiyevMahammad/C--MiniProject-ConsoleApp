@@ -104,6 +104,10 @@ namespace MiniProject
                 {
                     Console.WriteLine(ex.Message);
                 }
+                catch (InvalidNameException ex)
+                {
+                    Console.WriteLine(ex.Message);
+                }
                 catch (Exception ex)
                 {
                     Console.WriteLine(Messages.UnexpectedError + ex.Message);

@@ -124,6 +124,11 @@ namespace Service.Services
                 throw new EmptyNameException(Messages.EmptyName);
             }
 
+            if (!name.HasLetter())
+            {
+                throw new InvalidNameException(Messages.NameMustHaveLetter);
+            }
+
             if (count < 0)
             {
                 throw new NegativeValueException(Messages.NegativeCount);

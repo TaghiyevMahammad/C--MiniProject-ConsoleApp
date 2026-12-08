@@ -52,6 +52,7 @@
         public const string ProductAlreadyExists = "Bu adda məhsul artıq mövcuddur.";
 
         public const string EmptyName = "Ad boş ola bilməz.";
+        public const string NameMustHaveLetter = "Ad ən azı 1 hərf ehtiva etməlidir.";
         public const string EmptySearchText = "Axtarış mətni boş ola bilməz.";
         public const string NegativeCount = "Məhsul sayı mənfi ola bilməz.";
         public const string NegativePrice = "Qiymət mənfi ola bilməz.";

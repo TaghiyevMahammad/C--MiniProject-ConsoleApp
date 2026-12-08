@@ -136,6 +136,12 @@ namespace MiniProject.Controllers
             {
                 string name = ConsoleInput.ReadText(Messages.EnterProductName, Messages.EmptyName);
 
+                if (!name.HasLetter())
+                {
+                    Console.WriteLine(Messages.NameMustHaveLetter);
+                    continue;
+                }
+
                 if (_productService.ExistsByName(name, excludeId))
                 {
                     Console.WriteLine(Messages.ProductAlreadyExists);

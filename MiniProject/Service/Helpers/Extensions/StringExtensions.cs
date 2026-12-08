@@ -29,5 +29,17 @@
 
             return text.ToLower() == other.ToLower();
         }
+        public static bool HasLetter(this string text)
+        {
+            foreach (char symbol in text)
+            {
+                if (char.IsLetter(symbol))
+                {
+                    return true;
+                }
+            }
+
+            return false;
+        }
     }
 }
