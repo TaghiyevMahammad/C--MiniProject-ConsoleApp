@@ -26,6 +26,11 @@ namespace Service.Services
                 throw new EmptyNameException(Messages.EmptyName);
             }
 
+            if (ExistsByName(name))
+            {
+                throw new AlreadyExistsException(Messages.CategoryAlreadyExists);
+            }
+
             Category category = new Category();
             category.Name = name.Trim();
 
@@ -39,6 +44,11 @@ namespace Service.Services
             if (name.IsEmpty())
             {
                 throw new EmptyNameException(Messages.EmptyName);
+            }
+
+            if (ExistsByName(name, id))
+            {
+                throw new AlreadyExistsException(Messages.CategoryAlreadyExists);
             }
 
             category.Name = name.Trim();
@@ -75,7 +85,6 @@ namespace Service.Services
             return _categoryRepository.GetAll().OrderBy(c => c.Name).ToList();
         }
 
-        
         public List<Category> SearchByName(string text)
         {
             if (text.IsEmpty())
@@ -85,9 +94,15 @@ namespace Service.Services
 
             return _categoryRepository.GetAll().Where(c => c.Name.ContainsIgnoreCase(text)).ToList();
         }
+
         public List<Category> GetAll()
         {
             return _categoryRepository.GetAll();
+        }
+
+        public bool ExistsByName(string name, int excludeId = 0)
+        {
+            return _categoryRepository.GetAll().Any(c => c.Id != excludeId && c.Name.EqualsIgnoreCase(name.Trim()));
         }
     }
 }

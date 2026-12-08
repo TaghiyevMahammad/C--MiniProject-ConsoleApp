@@ -18,7 +18,7 @@ namespace MiniProject.Controllers
 
         public void Create()
         {
-            string name = ConsoleInput.ReadString(Messages.EnterCategoryName);
+            string name = ReadUniqueName(0);
 
             _categoryService.Create(name);
 
@@ -30,7 +30,7 @@ namespace MiniProject.Controllers
             int id = ConsoleInput.ReadId(Messages.EnterCategoryId);
             _categoryService.GetById(id);
 
-            string name = ConsoleInput.ReadString(Messages.EnterCategoryName);
+            string name = ReadUniqueName(id);
 
             _categoryService.Update(id, name);
 
@@ -62,7 +62,7 @@ namespace MiniProject.Controllers
 
         public void SearchByName()
         {
-            string text = ConsoleInput.ReadString(Messages.EnterSearchText);
+            string text = ConsoleInput.ReadText(Messages.EnterSearchText, Messages.EmptySearchText);
 
             ShowList(_categoryService.SearchByName(text), Messages.NothingFound);
         }
@@ -83,6 +83,21 @@ namespace MiniProject.Controllers
             foreach (Category category in categories)
             {
                 Console.WriteLine(category.ToInfo());
+            }
+        }
+        private string ReadUniqueName(int excludeId)
+        {
+            while (true)
+            {
+                string name = ConsoleInput.ReadText(Messages.EnterCategoryName, Messages.EmptyName);
+
+                if (_categoryService.ExistsByName(name, excludeId))
+                {
+                    Console.WriteLine(Messages.CategoryAlreadyExists);
+                    continue;
+                }
+
+                return name;
             }
         }
     }

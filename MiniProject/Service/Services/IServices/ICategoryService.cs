@@ -11,5 +11,6 @@ namespace Service.Services.IServices
         List<Category> SortByName();
         List<Category> SearchByName(string text);
         List<Category> GetAll();
+        bool ExistsByName(string name, int excludeId = 0);
     }
 }

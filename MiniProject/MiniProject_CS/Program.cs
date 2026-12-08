@@ -100,10 +100,15 @@ namespace MiniProject
                 {
                     Console.WriteLine(ex.Message);
                 }
+                catch (AlreadyExistsException ex)
+                {
+                    Console.WriteLine(ex.Message);
+                }
                 catch (Exception ex)
                 {
                     Console.WriteLine(Messages.UnexpectedError + ex.Message);
                 }
+
             }
         }
     }

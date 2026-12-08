@@ -1,6 +1,7 @@
 ﻿using Domain.Models;
 using MiniProject.Helpers;
 using Service.Helpers.Constants;
+using Service.Helpers.Exceptions;
 using Service.Helpers.Extensions;
 using Service.Services;
 using Service.Services.IServices;
@@ -26,12 +27,10 @@ namespace MiniProject.Controllers
                 return;
             }
 
-            string name = ConsoleInput.ReadString(Messages.EnterProductName);
+            string name = ReadUniqueName(0);
             int count = ConsoleInput.ReadCount(Messages.EnterProductCount);
             decimal price = ConsoleInput.ReadPrice(Messages.EnterProductPrice);
-
-            ShowCategories();
-            int categoryId = ConsoleInput.ReadId(Messages.EnterCategoryId);
+            int categoryId = ReadCategoryId();
 
             _productService.Create(name, count, price, categoryId);
 
@@ -43,12 +42,10 @@ namespace MiniProject.Controllers
             int id = ConsoleInput.ReadId(Messages.EnterProductId);
             _productService.GetById(id);
 
-            string name = ConsoleInput.ReadString(Messages.EnterProductName);
+            string name = ReadUniqueName(id);
             int count = ConsoleInput.ReadCount(Messages.EnterProductCount);
             decimal price = ConsoleInput.ReadPrice(Messages.EnterProductPrice);
-
-            ShowCategories();
-            int categoryId = ConsoleInput.ReadId(Messages.EnterCategoryId);
+            int categoryId = ReadCategoryId();
 
             _productService.Update(id, name, count, price, categoryId);
 
@@ -75,14 +72,14 @@ namespace MiniProject.Controllers
 
         public void SearchByName()
         {
-            string text = ConsoleInput.ReadString(Messages.EnterSearchText);
+            string text = ConsoleInput.ReadText(Messages.EnterSearchText, Messages.EmptySearchText);
 
             ShowList(_productService.SearchByName(text), Messages.NothingFound);
         }
 
         public void FilterByCategoryName()
         {
-            string categoryName = ConsoleInput.ReadString(Messages.EnterCategoryName);
+            string categoryName = ConsoleInput.ReadText(Messages.EnterCategoryName, Messages.EmptyName);
 
             ShowList(_productService.FilterByCategoryName(categoryName), Messages.NothingFound);
         }
@@ -97,11 +94,26 @@ namespace MiniProject.Controllers
             ShowList(_productService.GetAll(), Messages.ProductListEmpty);
         }
 
-        private void ShowCategories()
+        private int ReadCategoryId()
         {
             foreach (Category category in _categoryService.GetAll())
             {
                 Console.WriteLine(category.ToInfo());
+            }
+
+            while (true)
+            {
+                int categoryId = ConsoleInput.ReadId(Messages.EnterCategoryId);
+
+                try
+                {
+                    _categoryService.GetById(categoryId);
+                    return categoryId;
+                }
+                catch (NotFoundException ex)
+                {
+                    Console.WriteLine(ex.Message);
+                }
             }
         }
 
@@ -116,6 +128,21 @@ namespace MiniProject.Controllers
             foreach (Product product in products)
             {
                 Console.WriteLine(product.ToInfo());
+            }
+        }
+        private string ReadUniqueName(int excludeId)
+        {
+            while (true)
+            {
+                string name = ConsoleInput.ReadText(Messages.EnterProductName, Messages.EmptyName);
+
+                if (_productService.ExistsByName(name, excludeId))
+                {
+                    Console.WriteLine(Messages.ProductAlreadyExists);
+                    continue;
+                }
+
+                return name;
             }
         }
     }

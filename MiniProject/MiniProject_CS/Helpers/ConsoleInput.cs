@@ -1,60 +1,87 @@
 ﻿using System.Globalization;
 using Service.Helpers.Constants;
+using Service.Helpers.Extensions;
 
 namespace MiniProject.Helpers
 {
     public static class ConsoleInput
     {
-        public static string ReadString(string message)
+        public static string ReadText(string message, string errorMessage)
         {
-            Console.Write(message);
-            string? input = Console.ReadLine();
-
-            if (input == null)
+            while (true)
             {
-                return "";
-            }
+                Console.Write(message);
+                string input = Console.ReadLine() ?? "";
 
-            return input;
+                if (input.IsEmpty())
+                {
+                    Console.WriteLine(errorMessage);
+                    continue;
+                }
+
+                return input;
+            }
         }
 
         public static int ReadId(string message)
         {
-            Console.Write(message);
-            int id;
-
-            while (!int.TryParse(Console.ReadLine(), out id) || id <= 0)
+            while (true)
             {
-                Console.Write(Messages.WrongIdFormat);
-            }
+                Console.Write(message);
 
-            return id;
+                if (!int.TryParse(Console.ReadLine(), out int id) || id <= 0)
+                {
+                    Console.WriteLine(Messages.WrongIdFormat);
+                    continue;
+                }
+
+                return id;
+            }
         }
 
         public static int ReadCount(string message)
         {
-            Console.Write(message);
-            int count;
-
-            while (!int.TryParse(Console.ReadLine(), out count))
+            while (true)
             {
-                Console.Write(Messages.WrongCountFormat);
-            }
+                Console.Write(message);
 
-            return count;
+                if (!int.TryParse(Console.ReadLine(), out int count))
+                {
+                    Console.WriteLine(Messages.WrongCountFormat);
+                    continue;
+                }
+
+                if (count < 0)
+                {
+                    Console.WriteLine(Messages.NegativeCount);
+                    continue;
+                }
+
+                return count;
+            }
         }
 
         public static decimal ReadPrice(string message)
         {
-            Console.Write(message);
-            decimal price;
-
-            while (!decimal.TryParse(Console.ReadLine()?.Replace(',', '.'), NumberStyles.Number, CultureInfo.InvariantCulture, out price))
+            while (true)
             {
-                Console.Write(Messages.WrongPriceFormat);
-            }
+                Console.Write(message);
+                string input = (Console.ReadLine() ?? "").Replace(',', '.');
 
-            return price;
+                if (!decimal.TryParse(input, NumberStyles.Number, CultureInfo.InvariantCulture, out decimal price))
+                {
+                    Console.WriteLine(Messages.WrongPriceFormat);
+                    continue;
+                }
+
+                if (price < 0)
+                {
+                    Console.WriteLine(Messages.NegativePrice);
+                    continue;
+                }
+
+                return price;
+            }
         }
     }
 }

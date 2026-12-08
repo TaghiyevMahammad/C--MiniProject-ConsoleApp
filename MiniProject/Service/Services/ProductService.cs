@@ -28,6 +28,11 @@ namespace Service.Services
 
             Validate(name, count, price);
 
+            if (ExistsByName(name))
+            {
+                throw new AlreadyExistsException(Messages.ProductAlreadyExists);
+            }
+
             Category category = _categoryService.GetById(categoryId);
 
             Product product = new Product();
@@ -44,6 +49,11 @@ namespace Service.Services
             Product product = GetById(id);
 
             Validate(name, count, price);
+
+            if (ExistsByName(name, id))
+            {
+                throw new AlreadyExistsException(Messages.ProductAlreadyExists);
+            }
 
             Category category = _categoryService.GetById(categoryId);
 
@@ -100,6 +110,11 @@ namespace Service.Services
         public List<Product> GetAll()
         {
             return _productRepository.GetAll();
+        }
+
+        public bool ExistsByName(string name, int excludeId = 0)
+        {
+            return _productRepository.GetAll().Any(p => p.Id != excludeId && p.Name.EqualsIgnoreCase(name.Trim()));
         }
 
         private void Validate(string name, int count, decimal price)
