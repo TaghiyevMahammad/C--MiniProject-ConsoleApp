@@ -56,6 +56,8 @@
         public const string EmptySearchText = "Axtarış mətni boş ola bilməz.";
         public const string NegativeCount = "Məhsul sayı mənfi ola bilməz.";
         public const string NegativePrice = "Qiymət mənfi ola bilməz.";
+        public const string PriceMustBePositive = "Qiymət 0-dan böyük olmalıdır.";
+        public const string UpdateHint = "Dəyişmək istəmədiyiniz sahəni boş buraxın, köhnə dəyər qalacaq.";
         public const string WrongIdFormat = "Id müsbət tam ədəd olmalıdır.";
         public const string WrongCountFormat = "Say tam ədəd olmalıdır.";
         public const string WrongPriceFormat = "Qiymət rəqəm olmalıdır (məs: 12,50).";

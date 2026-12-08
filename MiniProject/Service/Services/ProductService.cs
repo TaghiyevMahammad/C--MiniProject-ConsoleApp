@@ -138,6 +138,11 @@ namespace Service.Services
             {
                 throw new NegativeValueException(Messages.NegativePrice);
             }
+
+            if (price == 0)
+            {
+                throw new NegativeValueException(Messages.PriceMustBePositive);
+            }
         }
     }
 }

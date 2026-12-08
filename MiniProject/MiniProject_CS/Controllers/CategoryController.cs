@@ -18,7 +18,13 @@ namespace MiniProject.Controllers
 
         public void Create()
         {
-            string name = ReadUniqueName(0);
+            string name;
+
+            do
+            {
+                name = ConsoleInput.ReadText(Messages.EnterCategoryName, Messages.EmptyName);
+            }
+            while (!IsValidName(name, 0));
 
             _categoryService.Create(name);
 
@@ -27,18 +33,42 @@ namespace MiniProject.Controllers
 
         public void Update()
         {
+            if (_categoryService.GetAll().Count == 0)
+            {
+                Console.WriteLine(Messages.CategoryListEmpty);
+                return;
+            }
+
+            GetAll();
+
             int id = ConsoleInput.ReadId(Messages.EnterCategoryId);
-            _categoryService.GetById(id);
+            Category category = _categoryService.GetById(id);
 
-            string name = ReadUniqueName(id);
+            Console.WriteLine(Messages.UpdateHint);
 
-            _categoryService.Update(id, name);
+            string? name;
+
+            do
+            {
+                name = ConsoleInput.ReadOptionalText(Messages.EnterCategoryName);
+            }
+            while (name != null && !IsValidName(name, id));
+
+            _categoryService.Update(id, name ?? category.Name);
 
             Console.WriteLine(Messages.CategoryUpdated);
         }
 
         public void Delete()
         {
+            if (_categoryService.GetAll().Count == 0)
+            {
+                Console.WriteLine(Messages.CategoryListEmpty);
+                return;
+            }
+
+            GetAll();
+
             int id = ConsoleInput.ReadId(Messages.EnterCategoryId);
 
             _categoryService.Delete(id);
@@ -72,6 +102,23 @@ namespace MiniProject.Controllers
             ShowList(_categoryService.GetAll(), Messages.CategoryListEmpty);
         }
 
+        private bool IsValidName(string name, int excludeId)
+        {
+            if (!name.HasLetter())
+            {
+                Console.WriteLine(Messages.NameMustHaveLetter);
+                return false;
+            }
+
+            if (_categoryService.ExistsByName(name, excludeId))
+            {
+                Console.WriteLine(Messages.CategoryAlreadyExists);
+                return false;
+            }
+
+            return true;
+        }
+
         private void ShowList(List<Category> categories, string emptyMessage)
         {
             if (categories.Count == 0)
@@ -83,27 +130,6 @@ namespace MiniProject.Controllers
             foreach (Category category in categories)
             {
                 Console.WriteLine(category.ToInfo());
-            }
-        }
-        private string ReadUniqueName(int excludeId)
-        {
-            while (true)
-            {
-                string name = ConsoleInput.ReadText(Messages.EnterCategoryName, Messages.EmptyName);
-
-                if (!name.HasLetter())
-                {
-                    Console.WriteLine(Messages.NameMustHaveLetter);
-                    continue;
-                }
-
-                if (_categoryService.ExistsByName(name, excludeId))
-                {
-                    Console.WriteLine(Messages.CategoryAlreadyExists);
-                    continue;
-                }
-
-                return name;
             }
         }
     }
